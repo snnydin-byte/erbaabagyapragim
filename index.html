@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>erbaabagyapragim.com — İyi Sarma, İyi Yaprakla Başlar</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,system-ui,sans-serif;background:#F7F3E8;color:#111;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+header{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;padding:18px 26px;font-size:12px;font-weight:800;letter-spacing:1px}
+header span{opacity:.6}
+/* SAHNE 1 - PALMO gibi kocaman tipografi + ortada ürün */
+.scene{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:80px 20px;position:relative;overflow:hidden}
+h1{font-size:clamp(48px,11vw,140px);line-height:.85;letter-spacing:-4px;font-weight:900}
+h1 i{font-weight:400;color:#2E5A35;font-style:normal}
+.big-img{width:min(420px,80vw);margin:-10px 0;filter:drop-shadow(0 30px 30px rgba(0,0,0,.2));animation:float 4s ease-in-out infinite;object-fit:contain}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-16px) rotate(2deg)}}
+.sub{max-width:520px;color:#666;font-size:15px;margin-top:18px}
+.pill{display:inline-block;background:#111;color:#fff;padding:13px 24px;border-radius:100px;font-weight:800;margin-top:22px}
+.bubble{position:absolute;background:#FFD93D;border-radius:100px;padding:10px 16px;font-size:12px;font-weight:800;box-shadow:0 10px 25px rgba(0,0,0,.15);animation:float 3s ease-in-out infinite}
+/* SAHNE 2 - Açılan bidon */
+.scene2{background:#1B3A24;color:#fff}
+.scene2 h2{font-size:clamp(36px,7vw,84px);line-height:.95;letter-spacing:-2px;text-align:center}
+.scene2 h2 i{color:#FFD93D;font-style:normal}
+.cards2{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:36px}
+.mini{background:#234A2E;border-radius:18px;padding:18px;width:200px;text-align:left}
+.mini b{font-size:28px;color:#FFD93D;display:block}.mini span{font-size:13px;opacity:.85}
+/* SAHNE 3 - Tatlar / Ürünler */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1100px;width:100%;margin-top:36px}
+.card{background:#fff;border-radius:22px;overflow:hidden;text-align:left;cursor:pointer;border:2px solid transparent}
+.card.active{border-color:#111}
+.card img{height:210px;object-fit:contain;padding:16px;background:#F8F5ED}
+.card-body{padding:18px}.card-body h3{font-size:19px}.card-body p{font-size:13px;color:#666;margin:6px 0}.card-body b{font-size:20px}
+.card-body button{margin-top:10px;background:#111;color:#fff;border:0;padding:11px 18px;border-radius:100px;font-weight:800;width:100%;cursor:pointer}
+/* SAHNE 4 - Yorumlar */
+.rev{display:flex;gap:14px;overflow-x:auto;max-width:1000px;width:100%;padding:20px 4px;scroll-snap-type:x mandatory}
+.rev div{min-width:260px;background:#fff;border-radius:18px;padding:20px;text-align:left;scroll-snap-align:start}
+.rev p{font-size:15px}.rev span{font-size:11px;letter-spacing:1px;opacity:.6;display:block;margin-top:12px}
+/* FİNAL */
+.final{background:#111;color:#fff}
+.final h2{font-size:clamp(60px,16vw,180px);letter-spacing:-5px;color:#FFD93D}
+.final p{opacity:.7}
+.reveal{opacity:0;transform:translateY(40px) scale(.96);transition:all .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.show{opacity:1;transform:none}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.bubble{display:none}}
+</style>
+</head>
+<body>
+
+<header><div>ERBAA BAĞ YAPRAĞIM</div><span>erbaabagyapragim.com</span><div><a href="https://wa.me/905435716060">SİPARİŞ →</a></div></header>
+
+<!-- 1. PALMO açılışı gibi -->
+<section class="scene">
+  <div class="bubble" style="left:12%;top:22%">%100 ERBAA</div>
+  <div class="bubble" style="right:12%;top:28%;animation-delay:.5s">0 KATKI</div>
+  <h1 class="reveal show">İYİ SARMA,<br><i>İYİ YAPRAKLA</i><br>BAŞLAR.</h1>
+  <img class="big-img" src="https://irlvselneggdhggsvkrt.supabase.co/storage/v1/render/image/public/site-images/10-kg-bidon-erbaa-yapragi.webp?width=1200&quality=90" alt="Erbaa Bağ Yaprağım Bidon">
+  <p class="sub">Kaydır. Yaprak nasıl bidona, bidon nasıl sarmaya dönüşüyor izle.</p>
+  <a class="pill" href="https://wa.me/905435716060?text=Merhaba,%20erbaabagyapragim.com%20%C3%BCzerinden%20sipari%C5%9F%20vermek%20istiyorum">WhatsApp'tan Sipariş Ver ↓</a>
+  <div class="bubble" style="left:18%;bottom:18%">İNCE • TÜYSÜZ</div>
+  <div class="bubble" style="right:16%;bottom:22%;animation-delay:1s">KALEM GİBİ DİZİLİ</div>
+</section>
+
+<!-- 2. Bidon açılıyor -->
+<section class="scene scene2">
+  <h2 class="reveal">BİDON<br><i>AÇILIYOR.</i></h2>
+  <img class="big-img reveal" style="width:min(320px,70vw)" src="https://irlvselneggdhggsvkrt.supabase.co/storage/v1/render/image/public/site-images/10-kg-bidon-erbaa-yapragi.webp?width=1200&quality=90" alt="Bidon">
+  <div class="cards2 reveal">
+    <div class="mini"><b>1. Sınıf</b><span>Tek tek el seçimi, 2. sınıf yok</span></div>
+    <div class="mini"><b>%100</b><span>Erbaa Narince, Ege değil</span></div>
+    <div class="mini"><b>3 Malzeme</b><span>Yaprak + su + kaya tuzu</span></div>
+  </div>
+</section>
+
+<!-- 3. Tüm ürünler - PALMO'daki tatlar gibi -->
+<section class="scene">
+  <h2 style="font-size:clamp(36px,6vw,72px);letter-spacing:-2px;line-height:.95" class="reveal">TÜM ÜRÜNLERİ<br>KEŞFET.</h2>
+  <p class="sub reveal">Birine tıkla, WhatsApp'tan direkt sipariş oluşsun.</p>
+  <div class="grid reveal" id="grid"></div>
+</section>
+
+<!-- 4. Yorumlar -->
+<section class="scene" style="background:#fff">
+  <h2 style="font-size:clamp(36px,6vw,72px);letter-spacing:-2px" class="reveal">SOFRALAR NE DİYOR?</h2>
+  <div class="rev reveal">
+    <div><p>"Hepsi kalem gibi dizilmiş derler ya, gerçekten de öyle."</p><span>INSTAGRAM YORUMU</span></div>
+    <div><p>"Damarsız ve boyutu çok iyi. Gönül rahatlığıyla sipariş edebilirsiniz."</p><span>INSTAGRAM YORUMU</span></div>
+    <div><p>"Evdekiler çok beğendi, bu sene kışlık yaprağı buradan almaya karar verdiler."</p><span>INSTAGRAM YORUMU</span></div>
+    <div><p>"Ege yaprağı diye Erbaa diye satan çok, burası gerçek Erbaa."</p><span>MÜŞTERİ</span></div>
+  </div>
+  <a class="pill" href="https://wa.me/905435716060">Sen de Dene →</a>
+</section>
+
+<!-- 5. Final -->
+<section class="scene final">
+  <p class="reveal">ERBAABAGYAPRAGIM.COM</p>
+  <h2 class="reveal">ERBAA</h2>
+  <p class="reveal">Bağdan sofranıza. 0543 571 60 60</p>
+  <a class="pill reveal" style="background:#FFD93D;color:#111" href="https://wa.me/905435716060?text=Merhaba,%20erbaabagyapragim.com%20sipari%C5%9F">Sipariş Ver</a>
+</section>
+
+<script>
+const WA="905435716060";
+const BIDON="https://irlvselneggdhggsvkrt.supabase.co/storage/v1/render/image/public/site-images/10-kg-bidon-erbaa-yapragi.webp?width=1200&quality=90";
+const SARMA="https://img.myloview.se/fototapeter/traditional-delicious-turkish-foods-stuffed-leaves-yaprak-sarmasi-400-244509245.jpg";
+const products=[
+{name:"5 KG BİDON",price:1499,text:"1.499 ₺",img:BIDON,desc:"Aile boyu salamura yaprak"},
+{name:"10 KG BİDON",price:2799,text:"2.799 ₺",img:BIDON,desc:"Kışlık, kalabalık aile"},
+{name:"19 KG BİDON",price:4999,text:"4.999 ₺",img:BIDON,desc:"Büyük boy, toplu alım"},
+{name:"HAZIR SARMA",price:0,text:"Toptan Fiyat Al",img:SARMA,desc:"Zeytinyağlı, sadece toptan"},
+{name:"TOPTAN",price:0,text:"Teklif Al",img:BIDON,desc:"Restoran / Market"},
+{name:"BAL YAPRAK",price:1499,text:"1.499 ₺",img:BIDON,desc:"Butik marka, el seçimi"}
+];
+const grid=document.getElementById('grid');
+products.forEach(p=>{
+  let d=document.createElement('div'); d.className='card';
+  d.innerHTML='<img src="'+p.img+'"><div class="card-body"><h3>'+p.name+'</h3><p>'+p.desc+'</p><b>'+p.text+'</b><button>Sipariş Ver →</button></div>';
+  d.onclick=()=>{ window.open('https://wa.me/'+WA+'?text='+encodeURIComponent('Merhaba, erbaabagyapragim.com üzerinden '+p.name+' siparişi vermek istiyorum'),' _blank'); };
+  grid.appendChild(d);
+});
+// Kaydırdıkça sahneler belirsin - PALMO etkisi
+const obs=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('show'); }),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
