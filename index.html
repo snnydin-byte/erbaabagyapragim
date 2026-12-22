@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ERBAA Bağ Yaprağım | Hakiki Erbaa Bağ Yaprağı - erbaabagyapragim.com</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,sans-serif;background:#F6F7F5;color:#111;line-height:1.5}
+body.lock{overflow:hidden}
+a{text-decoration:none;color:inherit}button{font-family:Inter;cursor:pointer}
+/* ÜST BAR - Wesiva v5 gibi */
+.topbar{background:#111;color:#fff;text-align:center;font-size:12px;padding:9px 12px;font-weight:600}
+.topbar b{color:#FFD94A}.topbar span{color:#FFD94A}
+/* HEADER */
+header{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid #EDEDEA}
+.head{max-width:1240px;margin:0 auto;padding:12px 16px;display:flex;gap:16px;align-items:center}
+.hamburger{width:44px;height:44px;border:1px solid #EDEDEA;background:#fff;border-radius:10px;font-size:19px;flex-shrink:0}
+.logo{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:22px;letter-spacing:-.5px;white-space:nowrap}
+.logo i{font-style:normal;color:#1A7A3A}.logo small{display:block;font-size:9px;letter-spacing:3px;color:#888;font-weight:700}
+.search{flex:1;display:flex;background:#F1F3F0;border-radius:100px;padding:5px 5px 5px 16px;align-items:center;gap:8px}
+.search input{flex:1;border:0;background:transparent;outline:none;font-size:14px;min-width:0}
+.search button{background:#1A7A3A;color:#fff;border:0;padding:11px 18px;border-radius:100px;font-weight:700;font-size:13px;white-space:nowrap}
+.head-icons{display:flex;gap:8px;align-items:center}
+.icon-btn{width:44px;height:44px;border:1px solid #EDEDEA;background:#fff;border-radius:50%;font-size:18px;display:flex;align-items:center;justify-content:center;position:relative}
+.icon-btn b{position:absolute;top:-4px;right:-4px;background:#E53935;color:#fff;font-size:10px;min-width:20px;height:20px;border-radius:100px;display:flex;align-items:center;justify-content:center;padding:0 4px}
+.cart-btn{background:#111;color:#fff;border:0;padding:12px 18px;border-radius:100px;font-weight:700;font-size:13px;white-space:nowrap}
+/* KATEGORİ NAV */
+.catnav{max-width:1240px;margin:0 auto;padding:0 16px;display:flex;gap:22px;overflow-x:auto;white-space:nowrap;font-size:13px;font-weight:600;color:#333;scrollbar-width:none}
+.catnav::-webkit-scrollbar{display:none}
+.catnav a{padding:12px 0;border-bottom:2px solid transparent}
+.catnav a.active{color:#1A7A3A;border-color:#1A7A3A}
+/* SOL MENÜ */
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:200;display:none}.overlay.open{display:block}
+.drawer-menu{position:fixed;top:0;left:0;bottom:0;width:100%;max-width:340px;background:#fff;color:#111;z-index:210;transform:translateX(-100%);transition:.3s;display:flex;flex-direction:column}
+.drawer-menu.open{transform:none}
+.menu-head{padding:18px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #EEE}
+.menu-head .close{width:44px;height:44px;border-radius:50%;background:#F1F3F0;border:0;font-size:18px}
+.menu-nav{padding:10px 16px;overflow:auto;flex:1}
+.menu-nav a{display:flex;justify-content:space-between;padding:14px 6px;border-bottom:1px solid #F1F1F1;font-weight:600;font-size:14px}
+.menu-nav a small{background:#FFD94A;padding:3px 8px;border-radius:100px;font-size:10px;font-weight:800}
+.menu-foot{padding:16px;border-top:1px solid #EEE;font-size:12px;color:#777}
+/* HERO - Wesiva banner */
+.wrap{max-width:1240px;margin:0 auto;padding:16px}
+.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:16px}
+.hero-main{background:#1A4A2E;border-radius:20px;padding:28px;color:#fff;position:relative;overflow:hidden;display:flex;gap:20px;align-items:center;min-height:300px}
+.hero-main::after{content:"🍃";position:absolute;right:18px;bottom:-20px;font-size:120px;opacity:.15}
+.hero-main h1{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(32px,4.5vw,52px);line-height:1.05;letter-spacing:-1px}
+.hero-main h1 em{font-style:normal;color:#C6E88A}
+.hero-main p{color:#D6E8D6;font-size:14px;margin:10px 0 16px;max-width:420px}
+.hero-main .cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn-white{background:#fff;color:#111;border:0;padding:13px 20px;border-radius:100px;font-weight:800;font-size:13px}
+.btn-outline{background:transparent;border:1px solid rgba(255,255,255,.4);color:#fff;padding:13px 18px;border-radius:100px;font-weight:700;font-size:13px}
+.hero-img{width:230px;height:230px;object-fit:cover;border-radius:16px;flex-shrink:0;background:#fff}
+.hero-side{display:flex;flex-direction:column;gap:16px}
+.mini{border-radius:20px;padding:20px;flex:1;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.mini.yellow{background:#FFD94A}.mini.peach{background:#FFE8D6}
+.mini b{font-size:18px;line-height:1.2;display:block}.mini span{font-size:12px;color:#555}
+.mini button{background:#111;color:#fff;border:0;padding:10px 16px;border-radius:100px;font-weight:700;font-size:12px;white-space:nowrap}
+/* KATEGORİ YUVARLAKLAR */
+.cats{display:flex;gap:14px;overflow-x:auto;padding:18px 2px;scrollbar-width:none}
+.cats::-webkit-scrollbar{display:none}
+.cat{min-width:92px;text-align:center;cursor:pointer}
+.cat i{width:72px;height:72px;border-radius:50%;background:#fff;border:1px solid #EDEDEA;display:flex;align-items:center;justify-content:center;font-size:30px;font-style:normal;margin:0 auto 8px}
+.cat.active i{border:2px solid #1A7A3A;background:#EAF5EC}
+.cat span{font-size:12px;font-weight:600}
+/* BÖLÜM BAŞLIĞI */
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;margin:22px 0 14px}
+.sec-head h2{font-family:'Plus Jakarta Sans',sans-serif;font-size:24px;letter-spacing:-.5px}
+.sec-head h2 span{color:#1A7A3A}
+.sec-head a{font-size:13px;font-weight:700;color:#1A7A3A}
+/* ÜRÜN KARTI - Wesiva tarzı */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pcard{background:#fff;border:1px solid #EDEDEA;border-radius:16px;overflow:hidden;cursor:pointer;transition:.2s;position:relative}
+.pcard:hover{box-shadow:0 12px 30px rgba(0,0,0,.08);transform:translateY(-2px)}
+.pcard img{width:100%;height:200px;object-fit:cover;background:#F7F2E7;padding:0}
+.badge{position:absolute;top:10px;left:10px;background:#E53935;color:#fff;font-size:11px;font-weight:800;padding:5px 9px;border-radius:100px}
+.badge.green{background:#1A7A3A}.badge.yellow{background:#FFD94A;color:#111}
+.fav{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;background:#fff;border:1px solid #EEE;font-size:16px}
+.pbody{padding:14px}
+.pbody .brand{font-size:11px;color:#888;letter-spacing:1px;font-weight:700}
+.pbody h3{font-size:15px;font-weight:700;line-height:1.3;margin:4px 0}
+.pbody .stars{font-size:11px;color:#F5A623}
+.pbody .net{font-size:12px;color:#777;margin-top:4px}
+.pbody .price{margin-top:10px;display:flex;gap:8px;align-items:baseline}
+.pbody .price b{font-size:19px}.pbody .price s{font-size:13px;color:#999}
+.pbody .kg{font-size:11px;color:#1A7A3A;font-weight:700}
+.pbody .actions{display:flex;gap:8px;margin-top:12px}
+.pbody .add{flex:1;background:#1A7A3A;color:#fff;border:0;padding:12px;border-radius:100px;font-weight:800;font-size:13px}
+.pbody .qty-btn{width:44px;height:44px;border-radius:50%;background:#F1F3F0;border:0;font-size:18px;font-weight:800}
+/* KAMPANYA */
+.campaign{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:18px}
+.campaign div{border-radius:16px;padding:20px;color:#fff}
+.campaign b{font-size:18px;display:block}.campaign span{font-size:13px;opacity:.9}
+/* VİDEO - site içinde */
+.videos{background:#fff;border:1px solid #EDEDEA;border-radius:20px;padding:22px;margin-top:24px}
+.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.video-card{border:1px solid #EDEDEA;border-radius:16px;overflow:hidden}
+.video-card video{width:100%;height:190px;object-fit:cover;background:#000;display:block}
+.video-card .vbody{padding:14px}.video-card h3{font-size:15px}.video-card p{font-size:12px;color:#666;margin-top:4px}
+/* YORUM + SSS */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.box{background:#fff;border:1px solid #EDEDEA;border-radius:20px;padding:22px}
+.box h3{font-size:18px;margin-bottom:12px}
+.rev{border-bottom:1px solid #F1F1F1;padding:12px 0}.rev:last-child{border:0}
+.rev p{font-size:14px}.rev span{font-size:11px;color:#888}
+.faq-item{border-bottom:1px solid #F1F1F1}.faq-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;display:flex;justify-content:space-between;font-weight:600;font-size:14px}
+.faq-item p{display:none;padding:0 0 14px;color:#666;font-size:13px}.faq-item.open p{display:block}
+/* FOOTER */
+footer{background:#111;color:#fff;margin-top:30px;padding:36px 16px 110px}
+.foot{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:24px;font-size:13px;color:#BBB}
+.foot b{color:#fff;display:block;margin-bottom:10px}.foot a{display:block;padding:4px 0}
+.bar{position:fixed;bottom:14px;left:14px;right:14px;max-width:620px;margin:auto;background:#111;color:#fff;border-radius:100px;padding:10px 10px 10px 18px;display:flex;justify-content:space-between;align-items:center;z-index:120;font-size:13px;box-shadow:0 15px 30px rgba(0,0,0,.3)}
+.bar a{background:#25D366;color:#fff;padding:11px 18px;border-radius:100px;font-weight:700}
+.wa-float{position:fixed;right:16px;bottom:78px;z-index:119;background:#25D366;color:#fff;border-radius:100px;padding:11px 16px;font-size:13px;font-weight:700;box-shadow:0 10px 25px rgba(0,0,0,.25)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:400;display:none;align-items:flex-end;justify-content:center}.modal.open{display:flex}
+.sheet{background:#fff;color:#111;width:100%;max-width:640px;max-height:92vh;overflow:auto;border-radius:20px 20px 0 0;padding:22px 22px 30px}
+.sheet img{height:260px;object-fit:cover;background:#F7F2E7;padding:0;width:100%;border-radius:14px}
+.sizes{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.sizes button{border:1px solid #DDD;background:#fff;padding:11px 14px;border-radius:10px;font-weight:600;min-height:48px}.sizes button.active{background:#111;color:#fff}
+.qty{display:inline-flex;align-items:center;border:1px solid #DDD;border-radius:100px}.qty button{width:44px;height:48px;border:0;background:none;font-size:20px}.qty b{width:28px;text-align:center}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:100%;max-width:420px;background:#fff;color:#111;z-index:300;transform:translateX(100%);transition:.3s;display:flex;flex-direction:column}.drawer.open{transform:none}
+.drawer-head{padding:16px;display:flex;justify-content:space-between;border-bottom:1px solid #EEE;font-weight:700}.drawer-items{flex:1;overflow:auto;padding:14px}.drawer-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #EEE}.drawer-item img{width:80px;height:70px;object-fit:cover;background:#F7F2E7;border-radius:10px}
+.drawer-foot{padding:16px;border-top:1px solid #EEE}.row{display:flex;justify-content:space-between;padding:4px 0;font-size:14px}.row.total{font-weight:800;font-size:18px}
+.coupon{display:flex;gap:8px;margin:10px 0}.coupon input{flex:1;padding:11px;border-radius:100px;border:1px solid #DDD}.coupon button{padding:11px 16px;border-radius:100px;background:#111;color:#fff;border:0;font-weight:700;min-height:48px}
+.progress{height:6px;background:#EEE;border-radius:100px;overflow:hidden;margin:10px 0}.progress i{display:block;height:100%;background:#25D366;transition:.4s}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.ccampaign{grid-template-columns:1fr}.video-grid{grid-template-columns:1fr}.split{grid-template-columns:1fr}.foot{grid-template-columns:1fr 1fr}.hero-img{width:160px;height:160px}.search{display:none}}
+@media(max-width:520px){.grid{grid-template-columns:1fr 1fr}.pcard img{height:150px}.hero-main{flex-direction:column;align-items:flex-start}.hero-img{width:100%;height:180px}}
+</style>
+</head>
+<body>
+<div class="topbar">🚚 <b>750 TL ve üzeri</b> siparişlerde kargo <span>BEDAVA</span> • Kupon: <b>ERBAA10</b> ile %10 indirim • Kapıda Ödeme Var</div>
+<header>
+<div class="head">
+<button class="hamburger" onclick="openMenu()">☰</button>
+<div class="logo">🍃 ERBAA <i>Bağ Yaprağım</i><small>ERBAA • TOKAT</small></div>
+<div class="search"><span>🔍</span><input id="searchInput" placeholder="5 kg bidon, kavanoz, sarma ara..." oninput="render()"><button onclick="document.getElementById('urunler').scrollIntoView({behavior:'smooth'})">Ara</button></div>
+<div class="head-icons">
+<button class="icon-btn" onclick="document.getElementById('videos').scrollIntoView({behavior:'smooth'})">▶</button>
+<button class="icon-btn">♡<b>0</b></button>
+<button class="cart-btn" onclick="openCart()">🛒 Sepet • <span id="topCart">0</span></button>
+</div>
+</div>
+<nav class="catnav"><a href="#" class="active">Tüm Ürünler</a><a href="#urunler">Salamura Yaprak</a><a href="#urunler">Kavanoz</a><a href="#urunler">Toptan / Bidon</a><a href="#videos">Videolarım</a><a href="#hakkimizda">Hikayemiz</a><a href="#iletisim">İletişim</a></nav>
+</header>
+
+<div class="overlay" id="menuOverlay" onclick="closeMenu()"></div>
+<aside class="drawer-menu" id="sideMenu">
+<div class="menu-head"><div class="logo">🍃 ERBAA <i>Bağ Yaprağım</i></div><button class="close" onclick="closeMenu()">✕</button></div>
+<nav class="menu-nav">
+<a href="#" onclick="closeMenu()">Anasayfa <span>→</span></a>
+<a href="#urunler" onclick="closeMenu()">Ürünlerimiz <span>→</span></a>
+<a href="#urunler" onclick="closeMenu()">Salamura Yaprak <span>→</span></a>
+<a href="#urunler" onclick="closeMenu()">Kavanoz <span>→</span></a>
+<a href="#urunler" onclick="closeMenu()">Toptan / Bidon <span>→</span></a>
+<a href="#videos" onclick="closeMenu()">Videolarım <small>YENİ</small> <span>→</span></a>
+<a href="#hakkimizda" onclick="closeMenu()">Hikayemiz <span>→</span></a>
+<a href="#iletisim" onclick="closeMenu()">İletişim <span>→</span></a>
+</nav>
+<div class="menu-foot"><b style="color:#111">0543 571 60 60</b><br>erbaabagyapragim.com • @erbaabagyapragim<br>Her gün 09:00 - 21:00</div>
+</aside>
+
+<div class="wrap">
+<section class="hero">
+<div class="hero-main">
+<div>
+<div style="font-size:11px;letter-spacing:2px;font-weight:800;color:#C6E88A">COĞRAFİ İŞARETLİ • NO: 258 • ERBAA</div>
+<h1>Hakiki Erbaa<br><em>Bağ Yaprağı</em><br>Kapında.</h1>
+<p>İnce, tüysüz, kalem gibi dizilen Narince yaprak. Sabah toplanır, kaya tuzuyla basılır, bidonla sofrana gelir.</p>
+<div class="cta"><button class="btn-white" onclick="document.getElementById('urunler').scrollIntoView({behavior:'smooth'})">Hemen Alışverişe Başla →</button><button class="btn-outline" onclick="document.getElementById('videos').scrollIntoView({behavior:'smooth'})">▶ Videoları İzle</button></div>
+<div style="margin-top:14px;font-size:12px">⭐⭐⭐⭐⭐ <b>4.9/5</b> • 2.400+ mutlu aile • 750 TL üzeri kargo bedava</div>
+</div>
+<img class="hero-img" src="" data-bidon alt="Erbaa Bağ Yaprağı Bidon">
+</div>
+<div class="hero-side">
+<div class="mini yellow"><div><b>5 Kg Bidon<br>₺1.250</b><span>Net 3.2 Kg yaprak • Ev için ideal</span></div><button onclick="quickAdd(0)">Sepete Ekle →</button></div>
+<div class="mini peach"><div><b>Toptan Fiyat<br>Al</b><span>Restoran / Market • 20 Kg üzeri</span></div><button onclick="buyDirect(7)">Teklif Al →</button></div>
+</div>
+</section>
+
+<div class="cats">
+<div class="cat active" onclick="filterCat('')"><i>🍃</i><span>Tümü</span></div>
+<div class="cat" onclick="filterCat('BIDON')"><i>🪣</i><span>Bidon</span></div>
+<div class="cat" onclick="filterCat('KAVANOZ')"><i>🫙</i><span>Kavanoz</span></div>
+<div class="cat" onclick="filterCat('TAZE')"><i>🌿</i><span>Taze</span></div>
+<div class="cat" onclick="filterCat('AİLE')"><i>👨‍👩‍👧</i><span>Aile Paketi</span></div>
+<div class="cat" onclick="filterCat('HAZIR')"><i>🍽️</i><span>Hazır Sarma</span></div>
+<div class="cat" onclick="filterCat('TOPTAN')"><i>🏪</i><span>Toptan</span></div>
+</div>
+
+<div class="sec-head"><h2>🔥 Bugünün <span>Fırsatları</span></h2><a href="#urunler">Tümünü Gör →</a></div>
+<div style="display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap"><select id="sortSelect" onchange="render()" style="padding:11px 14px;border-radius:100px;border:1px solid #DDD;background:#fff"><option value="popular">En Çok Satan</option><option value="low">Fiyat: Artan</option><option value="high">Fiyat: Azalan</option></select><span style="background:#111;color:#fff;padding:11px 16px;border-radius:100px;font-size:12px;font-weight:700">⏰ Fırsat 23:59'da bitiyor</span></div>
+
+<div id="urunler"><div class="grid" id="grid"></div></div>
+
+<div class="ccampaign">
+<div style="background:#1A7A3A"><b>2 Bidona Kargo Bedava</b><span>750 TL üzeri siparişlerde kargo bizden.</span><br><button style="background:#fff;color:#111;border:0;padding:10px 16px;border-radius:100px;font-weight:800;margin-top:12px" onclick="document.getElementById('urunler').scrollIntoView({behavior:'smooth'})">Fırsatı Yakala →</button></div>
+<div style="background:#FF6B35"><b>ERBAA10 ile %10 İndirim</b><span>Sepette kuponu yaz, indirim otomatik düşsün.</span><br><button style="background:#fff;color:#111;border:0;padding:10px 16px;border-radius:100px;font-weight:800;margin-top:12px" onclick="openCart()">Kuponu Kullan →</button></div>
+<div style="background:#111"><b>Kapıda Ödeme Var</b><span>Önce ürünü gör, sonra öde. Güvenli alışveriş.</span><br><button style="background:#FFD94A;color:#111;border:0;padding:10px 16px;border-radius:100px;font-weight:800;margin-top:12px" onclick="document.getElementById('urunler').scrollIntoView({behavior:'smooth'})">Sipariş Ver →</button></div>
+</div>
+
+<section class="videos" id="videos">
+<div class="sec-head" style="margin:0"><h2>▶ <span>Videolarım</span></h2><span style="font-size:12px;color:#777">Site içinde oynar, dışarı gitmez</span></div>
+<div class="video-grid">
+<div class="video-card"><video src="videos/video1.mp4" poster="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=800&q=80" preload="metadata" controls playsinline controlslist="nodownload" disablepictureinpicture></video><div class="vbody"><h3>Bağlarımızda Hasat</h3><p>Erbaa Ovası'nda sabah erken, ilk sürgün nasıl toplanıyor?</p></div></div>
+<div class="video-card"><video src="videos/video2.mp4" poster="https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=80" preload="metadata" controls playsinline controlslist="nodownload" disablepictureinpicture></video><div class="vbody"><h3>Mükemmel Sarma Nasıl Yapılır?</h3><p>İnce yaprak nasıl sarılır, dağılmadan nasıl pişirilir?</p></div></div>
+<div class="video-card"><video src="videos/video3.mp4" poster="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&q=80" preload="metadata" controls playsinline controlslist="nodownload" disablepictureinpicture></video><div class="vbody"><h3>Geleneksel Lezzet Sofranızda</h3><p>Bidon açılıyor, sofra kuruluyor.</p></div></div>
+</div>
+</section>
+
+<div class="split" id="hakkimizda">
+<div class="box"><h3>⭐ Sofralar Ne Diyor?</h3><div id="reviews"></div><p style="font-size:12px;color:#888;margin-top:8px">4.9 / 5 • 2.400+ mutlu aile • Coğrafi İşaret No: 258</p></div>
+<div class="box"><h3>❓ Sık Sorulanlar</h3><div class="faq-item"><button onclick="this.parentElement.classList.toggle('open')">5 Kg bidonda kaç kg yaprak var? <span>+</span></button><p>Brüt 5 Kg, Net yaprak 3.2 Kg.</p></div><div class="faq-item"><button onclick="this.parentElement.classList.toggle('open')">Kargo ne kadar sürer? <span>+</span></button><p>1-3 iş günü. 750 TL üzeri kargo bedava.</p></div><div class="faq-item"><button onclick="this.parentElement.classList.toggle('open')">Kapıda ödeme var mı? <span>+</span></button><p>Evet, kapıda nakit / kart ile ödeyebilirsin.</p></div><div class="faq-item"><button onclick="this.parentElement.classList.toggle('open')">Yaprak nasıl saklanır? <span>+</span></button><p>Serin yerde, kapağı kapalı. Açtıktan sonra buzdolabında.</p></div></div>
+</div>
+
+<div class="box" style="margin-top:16px"><h3>🌿 Erbaa'dan Sofranıza — Hikayemiz</h3><p style="font-size:14px;color:#555">Erbaa, Tokat'ın yaprak başkenti. Tokat yaprağının %90'ı Erbaa'dan. Kelkit Irmağı'nın suladığı ovada Mayıs-Haziran sabahlarında ilk sürgün toplanır, tek tek el ile seçilir, kaya tuzu + içme suyu ile basılır. Koruyucu yok, 2. sınıf yaprak yok.</p><div style="display:flex;gap:12px;margin-top:14px;flex-wrap:wrap"><span style="background:#EAF5EC;padding:10px 14px;border-radius:100px;font-size:12px;font-weight:700">🌿 %100 Doğal</span><span style="background:#FFF4CC;padding:10px 14px;border-radius:100px;font-size:12px;font-weight:700">🛡️ Coğrafi İşaretli</span><span style="background:#FFE8D6;padding:10px 14px;border-radius:100px;font-size:12px;font-weight:700">🚚 Soğuk Zincir</span></div></div>
+</div>
+
+<footer id="iletisim">
+<div class="foot">
+<div><div class="logo" style="color:#fff">🍃 ERBAA <i style="color:#C6E88A">Bağ Yaprağım</i></div><p style="margin-top:10px">Hakiki Erbaa Bağ Yaprağı. Erbaa'dan sofranıza.<br><br>📞 0543 571 60 60<br>🌐 erbaabagyapragim.com<br>📍 Tokat / Erbaa</p></div>
+<div><b>Kategoriler</b><a href="#urunler">Salamura Yaprak</a><a href="#urunler">Kavanoz</a><a href="#urunler">Bidon / Toptan</a><a href="#videos">Videolarım</a></div>
+<div><b>Yardım</b><a href="#hakkimizda">Hikayemiz</a><a href="#hakkimizda">Sık Sorulanlar</a><a href="https://wa.me/905435716060">Kargo Takip</a><a href="https://wa.me/905435716060">İade / Değişim</a></div>
+<div><b>İletişim</b><span>Her gün 09:00 - 21:00</span><br><a href="https://wa.me/905435716060" style="background:#25D366;color:#fff;padding:11px 16px;border-radius:100px;font-weight:700;text-align:center;margin-top:10px">💬 WhatsApp'tan Yaz</a></div>
+</div>
+<div style="max-width:1240px;margin:24px auto 0;border-top:1px solid #333;padding-top:16px;font-size:11px;color:#777;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px"><span>© 2026 ERBAA Bağ Yaprağım • Coğrafi İşaret No: 258</span><span>KVKK • Mesafeli Satış • Çerezler</span></div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/905435716060?text=Merhaba,%20erbaabagyapragim.com%20sipari%C5%9F">💬 WhatsApp'tan Sipariş Ver</a>
+<div class="bar"><span>Sepet: <b id="barCount">0</b> • <span id="barTotal">₺0</span> • <span style="color:#FFD94A">750 TL'ye kargo bedava</span></span><a href="javascript:void(0)" onclick="openCart()">SEPETİ GÖR →</a></div>
+
+<div class="modal" id="productModal"><div class="sheet"><button onclick="closeModal()" style="float:right;font-size:22px;background:none;border:0">✕</button><img id="dImg" src=""><div style="font-size:10px;letter-spacing:3px;color:#1A7A3A;font-weight:800;margin-top:12px">ERBAA KOLEKSİYONU • NO: 258</div><h2 id="dName" style="font-family:'Plus Jakarta Sans',sans-serif;font-size:28px;font-weight:800"></h2><div style="color:#F5A623">★★★★★ <b style="color:#111" id="dRate"></b></div><div style="margin:10px 0"><b id="dPrice" style="font-size:26px"></b> <span id="dKg" style="font-size:12px;color:#1A7A3A;font-weight:700"></span></div><p id="dDesc" style="color:#666;font-size:14px"></p><p id="dStory" style="font-style:italic;font-size:16px;margin-top:10px;border-left:3px solid #1A7A3A;padding-left:12px"></p><p id="dNet" style="font-size:12px;color:#888;margin-top:10px"></p><div style="font-size:10px;letter-spacing:2px;font-weight:700;margin-top:16px">BOYUT SEÇ</div><div class="sizes" id="dSizes"></div><div style="display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap"><div class="qty"><button onclick="changeQty(-1)">−</button><b id="dQty">1</b><button onclick="changeQty(1)">+</button></div><button style="background:#111;color:#fff;border:0;padding:14px 22px;border-radius:100px;font-size:12px;font-weight:800;flex:1;min-height:52px" onclick="addToCartFromDetail()">SEPETE EKLE — <span id="dTotal"></span></button></div><button style="background:#fff;border:1px solid #DDD;padding:14px;border-radius:100px;font-weight:600;width:100%;margin-top:10px;min-height:52px" onclick="buyNow()">Hemen Al - WhatsApp →</button></div></div>
+
+<div class="drawer" id="cartDrawer"><div class="drawer-head"><span>SEPETİNİZ (<span id="cartTitle">0</span>)</span><button onclick="closeCart()" style="border:0;background:none;font-size:20px">✕</button></div><div class="drawer-items" id="cartItems"></div><div style="padding:16px;border-top:1px solid #EEE"><div id="shipMsg" style="font-size:13px;font-weight:600"></div><div class="progress"><i id="shipBar" style="width:0%"></i></div><div class="coupon"><input id="couponInput" placeholder="Kupon: ERBAA10"><button onclick="applyCoupon()">UYGULA</button></div><div id="couponMsg" style="font-size:12px;color:#1A7A3A"></div><div class="row"><span>Ürün Toplamı</span><span id="subTotal">₺0</span></div><div class="row"><span>Kargo</span><span id="shipCost">₺0</span></div><div class="row"><span>İndirim</span><span id="discount">₺0</span></div><div class="row total"><span>Toplam</span><span id="grandTotal">₺0</span></div><button style="background:#111;color:#fff;border:0;padding:15px;border-radius:100px;font-weight:700;width:100%;margin-top:10px;min-height:52px" onclick="openCheckout()">ALIŞVERİŞİ TAMAMLA →</button></div></div>
+
+<div id="checkout" style="position:fixed;inset:0;background:#F6F7F5;color:#111;z-index:500;display:none;overflow:auto;padding:18px 18px 100px"><button onclick="closeCheckout()" style="border:0;background:none;font-size:20px">← Geri</button><h2 style="margin:14px 0;font-family:'Plus Jakarta Sans',sans-serif;font-size:32px">Ödeme</h2><div style="background:#fff;border:1px solid #DDD;padding:16px;margin-bottom:14px;border-radius:14px"><b>Sepet Özeti: <span id="coTotal"></span></b><br><span style="font-size:12px;color:#888" id="coItems"></span></div><div style="margin-bottom:12px"><label style="font-size:11px;letter-spacing:2px;font-weight:700">AD SOYAD</label><input id="fName" placeholder="Ad Soyad" style="width:100%;padding:13px;border:1px solid #DDD;background:#fff;border-radius:10px"></div><div style="margin-bottom:12px"><label style="font-size:11px;letter-spacing:2px;font-weight:700">TELEFON</label><input id="fPhone" placeholder="05__ ___ __ __" style="width:100%;padding:13px;border:1px solid #DDD;background:#fff;border-radius:10px"></div><div style="margin-bottom:12px"><label style="font-size:11px;letter-spacing:2px;font-weight:700">AÇIK ADRES</label><textarea id="fAddr" placeholder="Mahalle, sokak, bina, daire" style="width:100%;padding:13px;border:1px solid #DDD;background:#fff;border-radius:10px"></textarea></div><div style="font-weight:700;margin:14px 0">ÖDEME YÖNTEMİ</div><div onclick="selectPay(this,'Kapıda Ödeme')" style="border:2px solid #111;padding:16px;margin-bottom:10px;background:#fff;cursor:pointer;border-radius:14px"><b>Kapıda Ödeme</b><br><span style="font-size:13px;color:#888">Nakit / Kart</span></div><div onclick="selectPay(this,'Havale / EFT')" style="border:1px solid #DDD;padding:16px;margin-bottom:10px;background:#fff;cursor:pointer;border-radius:14px"><b>Havale / EFT</b><br><span style="font-size:13px;color:#888">Bilgi WhatsApp'tan gönderilir</span></div><button style="background:#111;color:#fff;border:0;padding:16px;border-radius:100px;font-weight:700;width:100%;min-height:52px" onclick="placeOrder()">SİPARİŞİ ONAYLA →</button><div id="orderSuccess" style="display:none;text-align:center;padding:30px"><div style="font-size:56px">✓</div><h2 style="font-family:'Plus Jakarta Sans',sans-serif;font-size:32px">Siparişiniz Alındı</h2><p>Sipariş No: <b id="orderNo"></b><br><span id="orderDetail"></span></p><button style="background:#111;color:#fff;border:0;padding:14px 22px;border-radius:100px;font-weight:700;margin-top:14px" onclick="trackOrder()">WhatsApp'tan Takip Et</button></div></div>
+
+<script>
+const WA="905435716060";
+// FOTOĞRAF: kendi bidon fotoğrafının linkini buraya yapıştır
+const BIDON="images/bidon.webp";
+const BIDON_FALLBACK="https://www.helalgetir.com/idea/dv/11/myassets/products/562/whatsapp-image-2026-07-01-at-12-00-13-1.jpeg?revision=1783077394";
+const SARMA="images/sarma.jpg";
+const SARMA_FALLBACK="https://img.myloview.se/fototapeter/traditional-delicious-turkish-foods-stuffed-leaves-yaprak-sarmasi-400-244509245.jpg";
+document.addEventListener('DOMContentLoaded',()=>{
+  document.querySelectorAll('[data-bidon]').forEach(im=>{ im.src=BIDON; im.onerror=()=>{ im.onerror=null; im.src=BIDON_FALLBACK; }; });
+  const allVideos=document.querySelectorAll('#videos video');
+  allVideos.forEach(v=>{
+    v.addEventListener('click',(e)=>{ e.preventDefault(); e.stopPropagation(); if(v.paused) v.play(); else v.pause(); });
+    v.addEventListener('play',()=>{ allVideos.forEach(o=>{ if(o!==v) o.pause(); }); });
+  });
+});
+let activeCat="";
+function filterCat(c){ activeCat=c; document.querySelectorAll('.cat').forEach(el=>el.classList.remove('active')); event.currentTarget.classList.add('active'); render(); }
+const products=[
+{id:0,name:"5 kg Salamura Yaprak",price:1250,old:1490,img:BIDON,fallback:BIDON_FALLBACK,desc:"Ev ve toplu kullanım için ideal, ince yaprak.",story:"Ev kullanımı için ideal.",tag:"BIDON",rate:"4.9 (328)",net:"Brüt 5 Kg • Net 3.2 Kg",sizes:[{label:"5 KG",price:1250,kg:250,net:"Brüt 5 Kg • Net 3.2 Kg"},{label:"10 KG",price:2799,kg:280,net:"Brüt 10 Kg • Net 6.5 Kg"},{label:"19 KG",price:4999,kg:263,net:"Brüt 19 Kg • Net 12 Kg"}]},
+{id:1,name:"10 kg Salamura Yaprak",price:2799,old:3290,img:BIDON,fallback:BIDON_FALLBACK,desc:"Restoran ve toptan kullanıma uygun ekonomik seçenek.",story:"Restoran için ekonomik.",tag:"BIDON",rate:"4.9 (214)",net:"Brüt 10 Kg • Net 6.5 Kg",sizes:[{label:"5 KG",price:1250,kg:250,net:"Brüt 5 Kg • Net 3.2 Kg"},{label:"10 KG",price:2799,kg:280,net:"Brüt 10 Kg • Net 6.5 Kg"},{label:"19 KG",price:4999,kg:263,net:"Brüt 19 Kg • Net 12 Kg"}]},
+{id:2,name:"19 kg Salamura Yaprak",price:4999,old:5890,img:BIDON,fallback:BIDON_FALLBACK,desc:"Büyük boy. Lokanta, toplu alım.",story:"Lokantanın gizli silahı.",tag:"BIDON",rate:"5.0 (96)",net:"Brüt 19 Kg • Net 12 Kg",sizes:[{label:"5 KG",price:1250,kg:250,net:"Brüt 5 Kg • Net 3.2 Kg"},{label:"10 KG",price:2799,kg:280,net:"Brüt 10 Kg • Net 6.5 Kg"},{label:"19 KG",price:4999,kg:263,net:"Brüt 19 Kg • Net 12 Kg"}]},
+{id:3,name:"Klasik Kavanoz 720 g",price:189,old:240,img:BIDON,fallback:BIDON_FALLBACK,desc:"720 g Salamura Asma Yaprağı. Küçük boy, denemelik.",story:"İlk kez deneyenler için.",tag:"KAVANOZ",rate:"4.9 (412)",net:"Net: 720 g",sizes:[{label:"720 G",price:189,kg:262,net:"Net: 720 g"}]},
+{id:4,name:"Taze Bağ Yaprağı 500 g",price:249,old:299,img:BIDON,fallback:BIDON_FALLBACK,desc:"500 g • Mevsimlik • Körpe yaprak.",story:"Mevsimlik, körpe.",tag:"TAZE",rate:"4.9 (298)",net:"Net: 500 g",sizes:[{label:"500 G",price:249,kg:498,net:"Net: 500 g"}]},
+{id:5,name:"Aile Paketi 3 x 720 g",price:499,old:620,img:BIDON,fallback:BIDON_FALLBACK,desc:"3 x 720 g Avantajlı • Çok Satan",story:"Aile boyu avantaj.",tag:"AİLE",rate:"5.0 (524)",net:"Net: 2.160 g",sizes:[{label:"3 x 720 G",price:499,kg:231,net:"Net: 2.160 g"}]},
+{id:6,name:"Hazır Yaprak Sarma 1 Kg",price:0,old:0,img:SARMA,fallback:SARMA_FALLBACK,desc:"Zeytinyağlı, altın sarısı. Sadece toptan.",story:"Sarmaya vaktin yoksa.",tag:"HAZIR",rate:"4.8 (142)",net:"1 Kg paket",sizes:[{label:"TOPTAN",price:0,kg:0,net:"Toptan fiyat için yaz"}]},
+{id:7,name:"Toptan Salamura 20 Kg+",price:0,old:0,img:BIDON,fallback:BIDON_FALLBACK,desc:"Restoran / Market. 20 Kg üzeri.",story:"Restoran mutfağına özel.",tag:"TOPTAN",rate:"5.0 (61)",net:"20 Kg üzeri",sizes:[{label:"TOPTAN",price:0,kg:0,net:"20 Kg üzeri"}]}
+];
+function load(k,d){ try{ return JSON.parse(localStorage.getItem(k))||d; }catch(e){ return d; } }
+function save(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} }
+let cart=load('erbaa_cart',[]), coupon=load('erbaa_coupon',0), payMethod="Kapıda Ödeme", currentId=0, detailQty=1, selectedSize=0;
+let reviews=load('erbaa_reviews',[{n:"AYŞE — İSTANBUL",t:"Hepsi kalem gibi dizilmiş derler ya, gerçekten de öyle. Damarsız, boyutu çok iyi."},{n:"FATMA — ANKARA",t:"Evdekiler çok beğendi, bu sene kışlık yaprağı buradan almaya karar verdiler."},{n:"ELİF — SAMSUN",t:"Kargo hızlı geldi, bidon sağlam. Yapraklar incecik."}]);
+function openMenu(){ document.getElementById('sideMenu').classList.add('open'); document.getElementById('menuOverlay').classList.add('open'); document.body.classList.add('lock'); }
+function closeMenu(){ document.getElementById('sideMenu').classList.remove('open'); document.getElementById('menuOverlay').classList.remove('open'); document.body.classList.remove('lock'); }
+document.addEventListener('contextmenu',e=>{ if(e.target.tagName==='IMG') e.preventDefault(); });
+function render(){
+  const q=(document.getElementById('searchInput').value||"").toLowerCase();
+  const sort=document.getElementById('sortSelect').value;
+  let list=products.filter(p=>(!activeCat||p.tag===activeCat)&&(p.name.toLowerCase().includes(q)||p.tag.toLowerCase().includes(q)));
+  if(sort==="low") list=[...list].sort((a,b)=>a.price-b.price);
+  if(sort==="high") list=[...list].sort((a,b)=>b.price-a.price);
+  const disc = p => p.old? Math.round((1-p.price/p.old)*100):0;
+  document.getElementById('grid').innerHTML=list.map(p=>`<div class="pcard" onclick="openProduct(${p.id})">${p.old?`<span class="badge">%${disc(p)} İNDİRİM</span>`:p.tag==='TOPTAN'?`<span class="badge green">TOPTAN</span>`:`<span class="badge yellow">ÇOK SATAN</span>`}<button class="fav" onclick="event.stopPropagation();this.textContent=this.textContent==='♡'?'♥':'♡'">♡</button><img src="${p.img}" onerror="this.onerror=null;this.src='${p.fallback}'" draggable="false"><div class="pbody"><div class="brand">ERBAA • ${p.tag}</div><h3>${p.name}</h3><div class="stars">★★★★★ ${p.rate}</div><div class="net">${p.net}</div><div class="price"><b>${p.price? '₺'+p.price.toLocaleString('tr-TR') : 'Toptan Fiyat Al'}</b>${p.old?`<s>₺${p.old.toLocaleString('tr-TR')}</s>`:''}</div><div class="kg">${p.price? 'Kg: ₺'+Math.round(p.price/ (p.id===0?3.2:p.id===1?6.5:p.id===2?12:p.id===3?0.72:p.id===4?0.5:p.id===5?2.16:1)) : 'Teklif için yaz'}</div><div class="actions"><button class="add" onclick="event.stopPropagation();${p.price? 'quickAdd('+p.id+')' : 'buyDirect('+p.id+')'}">${p.price? 'Sepete Ekle' : 'Teklif Al'}</button></div></div></div>`).join('');
+  renderReviews(); updateCart();
+}
+function renderReviews(){ document.getElementById('reviews').innerHTML=reviews.map(r=>`<div class="rev"><p>“${r.t}”</p><span>${r.n} • ★★★★★</span></div>`).join(''); }
+function openProduct(id){ currentId=id; detailQty=1; selectedSize=0; const p=products[id]; const img=document.getElementById('dImg'); img.src=p.img; img.onerror=()=>{ img.onerror=null; img.src=p.fallback; }; document.getElementById('dName').textContent=p.name; document.getElementById('dRate').textContent=p.rate; document.getElementById('dDesc').textContent=p.desc; document.getElementById('dStory').textContent=p.story; document.getElementById('dSizes').innerHTML=p.sizes.map((s,i)=>`<button class="${i===0?'active':''}" onclick="selectSize(${i})">${s.label}<br><small>${s.price? '₺'+s.price.toLocaleString('tr-TR') : 'Teklif Al'}</small></button>`).join(''); updateDetail(); document.getElementById('productModal').classList.add('open'); document.body.classList.add('lock'); }
+function selectSize(i){ selectedSize=i; document.querySelectorAll('#dSizes button').forEach((b,idx)=>b.classList.toggle('active',idx===i)); updateDetail(); }
+function updateDetail(){ const s=products[currentId].sizes[selectedSize]; document.getElementById('dPrice').textContent=s.price? '₺'+s.price.toLocaleString('tr-TR') : 'Toptan Fiyat Al'; document.getElementById('dKg').textContent=s.kg? ' • Kg: ₺'+s.kg : ''; document.getElementById('dNet').textContent=s.net; document.getElementById('dQty').textContent=detailQty; document.getElementById('dTotal').textContent=s.price? '₺'+(s.price*detailQty).toLocaleString('tr-TR') : 'Teklif Al'; }
+function changeQty(d){ detailQty=Math.max(1,Math.min(10,detailQty+d)); updateDetail(); }
+function closeModal(){ document.getElementById('productModal').classList.remove('open'); document.body.classList.remove('lock'); }
+function quickAdd(id){ const p=products[id]; if(!p.price) return buyDirect(id); addToCart(id,1,p.sizes[0].label,p.price); }
+function addToCartFromDetail(){ const s=products[currentId].sizes[selectedSize]; if(!s.price) return buyNow(); addToCart(currentId,detailQty,s.label,s.price); closeModal(); }
+function addToCart(id,qty,sizeLabel,price){ const ex=cart.find(c=>c.id===id && c.size===sizeLabel && c.price===price); if(ex) ex.qty+=qty; else cart.push({id,qty,size:sizeLabel,price}); save('erbaa_cart',cart); updateCart(); openCart(); }
+function updateCart(){
+  const count=cart.reduce((s,c)=>s+c.qty,0);
+  const sub=cart.reduce((s,c)=>s+c.price*c.qty,0);
+  const ship= sub>=750||sub===0 ? 0 : 99;
+  const disc= coupon? Math.round(sub*0.10) : 0;
+  const total=sub+ship-disc;
+  document.getElementById('barCount').textContent=count; document.getElementById('topCart').textContent=count;
+  document.getElementById('barTotal').textContent='₺'+total.toLocaleString('tr-TR');
+  document.getElementById('cartTitle').textContent=count;
+  document.getElementById('cartItems').innerHTML=cart.length? cart.map((c,i)=>{ const p=products[c.id]; return `<div class="drawer-item"><img src="${p.img}" onerror="this.onerror=null;this.src='${p.fallback}'"><div style="flex:1"><b style="font-size:14px">${p.name} • ${c.size||''}</b><br>₺${c.price.toLocaleString('tr-TR')}<br><div class="qty" style="margin-top:6px"><button onclick="chgCart(${i},-1)">−</button><b>${c.qty}</b><button onclick="chgCart(${i},1)">+</button></div></div><button onclick="removeCart(${i})" style="border:0;background:none;font-size:18px">✕</button></div>`; }).join('') : '<p style="text-align:center;padding:30px">Sepetiniz boş.</p>';
+  document.getElementById('subTotal').textContent='₺'+sub.toLocaleString('tr-TR');
+  document.getElementById('shipCost').textContent= ship===0? 'Bedava' : '₺'+ship;
+  document.getElementById('discount').textContent='-₺'+disc.toLocaleString('tr-TR');
+  document.getElementById('grandTotal').textContent='₺'+total.toLocaleString('tr-TR');
+  const pct=Math.min(100, sub/750*100);
+  document.getElementById('shipBar').style.width=pct+'%';
+  document.getElementById('shipMsg').textContent= sub>=750 ? 'Kargo bedava kazandınız.' : 'Kargo bedava için ₺'+(750-sub).toLocaleString('tr-TR')+' kaldı';
+  save('erbaa_cart',cart);
+}
+function chgCart(i,d){ cart[i].qty=Math.max(1,cart[i].qty+d); updateCart(); }
+function removeCart(i){ cart.splice(i,1); updateCart(); }
+function applyCoupon(){ const v=document.getElementById('couponInput').value.trim().toUpperCase(); if(v==="ERBAA10"){ coupon=1; save('erbaa_coupon',1); document.getElementById('couponMsg').textContent="Kupon uygulandı: %10 indirim"; } else { coupon=0; save('erbaa_coupon',0); document.getElementById('couponMsg').textContent="Geçersiz kupon. Dene: ERBAA10"; } updateCart(); }
+function openCart(){ document.getElementById('cartDrawer').classList.add('open'); document.body.classList.add('lock'); updateCart(); }
+function closeCart(){ document.getElementById('cartDrawer').classList.remove('open'); document.body.classList.remove('lock'); }
+function openCheckout(){ if(!cart.length) return alert("Sepetiniz boş"); document.getElementById('coTotal').textContent=document.getElementById('grandTotal').textContent; document.getElementById('coItems').textContent=cart.map(c=>products[c.id].name+" • "+(c.size||"")+" x "+c.qty).join(", "); document.getElementById('checkout').style.display='block'; }
+function closeCheckout(){ document.getElementById('checkout').style.display='none'; document.getElementById('orderSuccess').style.display='none'; }
+function selectPay(el,m){ document.querySelectorAll('#checkout div[onclick^="selectPay"]').forEach(p=>p.style.border="1px solid #DDD"); el.style.border="2px solid #111"; payMethod=m; }
+function placeOrder(){ const name=document.getElementById('fName').value; const phone=document.getElementById('fPhone').value; const addr=document.getElementById('fAddr').value; if(!name||!phone||!addr) return alert("Ad, telefon ve adresi doldur"); const no='ERB-2026-'+Math.floor(1000+Math.random()*9000); document.getElementById('orderNo').textContent=no; document.getElementById('orderDetail').textContent=name+" • "+payMethod+" • "+document.getElementById('grandTotal').textContent; document.getElementById('orderSuccess').style.display='block'; cart=[]; save('erbaa_cart',[]); updateCart(); window.open('https://wa.me/'+WA+'?text='+encodeURIComponent('Merhaba, erbaabagyapragim.com siparişim: '+no+' - '+name+' - '+phone+' - '+addr+' - '+payMethod),'_blank'); }
+function trackOrder(){ window.open('https://wa.me/'+WA+'?text='+encodeURIComponent('Merhaba, siparişimi takip etmek istiyorum'),' _blank'); }
+function buyNow(){ const p=products[currentId]; const s=p.sizes[selectedSize]; window.open('https://wa.me/'+WA+'?text='+encodeURIComponent('Merhaba, erbaabagyapragim.com üzerinden '+p.name+' • '+s.label+' x '+detailQty+' siparişi vermek istiyorum'),' _blank'); }
+function buyDirect(id){ const p=products[id]; window.open('https://wa.me/'+WA+'?text='+encodeURIComponent('Merhaba, erbaabagyapragim.com üzerinden '+p.name+' için toptan fiyat almak istiyorum'),' _blank'); }
+render();
+</script>
+</body>
+</html>
