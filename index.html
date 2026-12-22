@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Erbaa Bağ Yaprağım — Coğrafi İşaretli Erbaa Narince Yaprağı</title>
+<meta name="description" content="İnce, tüysüz, kalem gibi dizili. Coğrafi işaretli Erbaa Narince Bağ Yaprağı. Bağdan sofranıza.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#11150F;--green:#1B3A24;--line:#E6E0D0;--cream:#F8F5ED;--muted:#6B6F66;--gold:#A98A1F}
+body{font-family:Inter,system-ui,sans-serif;background:#fff;color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+img{width:100%;display:block;object-fit:cover}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+/* HEADER - Zera gibi sade */
+header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.head{display:flex;justify-content:space-between;align-items:center;height:66px}
+.logo{font-family:Fraunces,serif;font-size:22px;font-weight:600;letter-spacing:-.3px}
+.logo i{color:var(--gold);font-style:normal}
+.logo small{display:block;font-family:Inter;font-size:9px;letter-spacing:3.5px;color:#999;font-weight:800}
+nav{display:none;gap:28px;font-size:13.5px;font-weight:600;color:#444}
+nav a:hover{color:#000}
+.btn{background:var(--ink);color:#fff;padding:11px 18px;border-radius:100px;font-size:13.5px;font-weight:700}
+.btn-green{background:#25D366}
+@media(min-width:860px){nav{display:flex}}
+/* HERO - Tek mesaj */
+.hero{padding:64px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:100px;padding:7px 12px;font-size:12px;font-weight:700}
+.badge b{width:7px;height:7px;background:#2FA84F;border-radius:50%;display:inline-block}
+.hero h1{font-family:Fraunces,serif;font-size:64px;line-height:.98;letter-spacing:-1.5px;margin:22px 0 18px;font-weight:600}
+.hero h1 em{color:var(--green);font-weight:600}
+.hero p{font-size:18px;color:var(--muted);max-width:520px}
+.hero-cta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn-lg{padding:16px 26px;font-size:15px}
+.btn-outline{border:1px solid #D8D2BE;background:#fff;padding:16px 24px;border-radius:100px;font-weight:700;font-size:15px}
+.hero-note{font-size:12.5px;color:#999;margin-top:14px}
+.hero-img{border-radius:24px;overflow:hidden;position:relative;aspect-ratio:4/3.4;background:#eee}
+.hero-img img{height:100%}
+.hero-card{position:absolute;left:16px;bottom:16px;right:16px;background:#fff;border-radius:16px;padding:16px;display:flex;justify-content:space-between;gap:12px;box-shadow:0 15px 35px rgba(0,0,0,.15)}
+.hero-card b{font-size:15px}
+.hero-card span{font-size:12.5px;color:var(--muted)}
+/* PROOF BAR */
+.proof{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:56px}
+.proof-in{display:flex;justify-content:space-between;gap:20px;padding:22px 0;flex-wrap:wrap}
+.proof-in div b{font-family:Fraunces,serif;font-size:26px;display:block}
+.proof-in div span{font-size:12.5px;color:var(--muted)}
+/* SECTION */
+section{padding:80px 0}
+.kicker{font-size:11px;letter-spacing:3px;font-weight:800;color:var(--gold)}
+h2{font-family:Fraunces,serif;font-size:44px;line-height:1.05;letter-spacing:-1px;margin:14px 0 14px;font-weight:600}
+.sub{color:var(--muted);max-width:640px;font-size:17px}
+/* PRODUCTS - Zera fiyat kartı gibi */
+.cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin-top:36px}
+.card{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#fff}
+.card.featured{border:2px solid var(--ink);position:relative}
+.card.featured:before{content:"EN ÇOK TERCİH EDİLEN";position:absolute;top:14px;left:14px;background:var(--ink);color:#fff;font-size:10px;letter-spacing:1.5px;font-weight:800;padding:6px 10px;border-radius:100px}
+.card img{height:240px}
+.card-body{padding:22px}
+.card-body h3{font-family:Fraunces,serif;font-size:26px;margin-bottom:6px}
+.card-body p{font-size:14px;color:var(--muted)}
+.price{font-size:32px;font-weight:800;margin:16px 0 4px;letter-spacing:-.5px}
+.price small{font-size:13px;color:#999;font-weight:500}
+.card-body ul{list-style:none;margin:14px 0;font-size:14px;color:#333}
+.card-body li{padding:7px 0;border-top:1px solid #F0EBDD}
+.card-body li:before{content:"— ";color:var(--gold);font-weight:800}
+.card .btn{display:block;text-align:center;padding:14px;margin-top:10px}
+/* CALCULATOR - interaktif */
+.calc{background:var(--cream);border-radius:24px;padding:28px;margin-top:36px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.calc h3{font-family:Fraunces,serif;font-size:28px}
+.qty{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.qty button{border:1px solid #D8D2BE;background:#fff;padding:12px 18px;border-radius:100px;font-weight:700;cursor:pointer}
+.qty button.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.calc-total{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.calc-total b{font-size:34px}
+.calc-total p{font-size:13px;color:var(--muted)}
+/* PROCESS - Zera 01 02 03 */
+.process{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:0;border-top:1px solid var(--line);margin-top:36px}
+.step{padding:24px 20px;border-right:1px solid var(--line)}
+.step:last-child{border-right:0}
+.step b{font-family:Fraunces,serif;font-size:40px;color:#E6E0D0}
+.step h3{margin:18px 0 8px;font-size:18px}
+.step p{font-size:14px;color:var(--muted)}
+/* STORY SPLIT */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.split img{border-radius:24px;height:480px}
+.check{list-style:none;margin-top:22px}
+.check li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:12px;font-size:15px}
+.check li:before{content:"✓";color:#2FA84F;font-weight:800}
+/* REVIEWS */
+.reviews{background:var(--ink);color:#fff;border-radius:28px;padding:36px}
+.reviews h2{color:#fff}
+.rev-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:28px}
+.rev{background:#1E241B;border-radius:18px;padding:22px}
+.rev p{font-size:15px;line-height:1.65}
+.rev span{font-size:11px;letter-spacing:1.5px;opacity:.6;display:block;margin-top:14px}
+/* FAQ */
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item button{width:100%;text-align:left;background:none;border:0;padding:20px 0;display:flex;justify-content:space-between;font-size:16px;font-weight:700;cursor:pointer;font-family:Inter}
+.faq-item p{display:none;padding:0 0 20px;color:var(--muted);font-size:14.5px}
+.faq-item.open p{display:block}
+/* FINAL CTA */
+.final{background:var(--green);color:#fff;border-radius:28px;padding:48px 28px;text-align:center}
+.final h2{color:#fff}
+.final p{color:#CBD5C8;max-width:560px;margin:0 auto}
+.final .btn{background:#fff;color:#111;padding:16px 30px;display:inline-block;margin-top:24px;font-size:15px}
+footer{padding:36px 0 100px;text-align:center;font-size:13px;color:#999;border-top:1px solid var(--line)}
+.sticky-bar{position:fixed;bottom:16px;left:16px;right:16px;max-width:520px;margin:auto;background:#111;color:#fff;border-radius:100px;padding:12px 12px 12px 18px;display:flex;justify-content:space-between;align-items:center;z-index:100;box-shadow:0 15px 35px rgba(0,0,0,.3);font-size:13px;font-weight:700}
+.sticky-bar a{background:#25D366;color:#fff;padding:10px 18px;border-radius:100px}
+@media(max-width:860px){
+.hero-grid,.split,.calc{grid-template-columns:1fr}.hero h1{font-size:46px}h2{font-size:34px}.cards,.rev-grid,.process{grid-template-columns:1fr}.process .step{border-right:0;border-bottom:1px solid var(--line)}.split img{height:320px}section{padding:56px 0}
+}
+</style>
+</head>
+<body>
+
+<header><div class="wrap head">
+  <a class="logo" href="#">Erbaa <i>Bağ Yaprağım</i><small>ERBAA • TOKAT</small></a>
+  <nav><a href="#urunler">Ürünler</a><a href="#surec">Süreç</a><a href="#hikaye">Hikaye</a><a href="#yorumlar">Yorumlar</a><a href="#sss">S.S.S</a></nav>
+  <a class="btn" href="https://wa.me/905000000000?text=Merhaba,%20Erbaa%20ba%C4%9F%20yapra%C4%9F%C4%B1%20sipari%C5%9Fi">Sipariş Ver</a>
+</div></header>
+
+<div class="wrap">
+  <!-- HERO -->
+  <div class="hero"><div class="hero-grid">
+    <div>
+      <span class="badge"><b></b> 2026 YENİ MAHSUL • STOKTA</span>
+      <h1>İyi sarma,<br><em>iyi yaprakla</em><br>başlar.</h1>
+      <p>Coğrafi işaretli Erbaa Narince yaprağı. İnce, tüysüz, kalem gibi dizili. Bağdan, aracısız, sofranıza.</p>
+      <div class="hero-cta">
+        <a class="btn btn-lg btn-green" href="https://wa.me/905000000000?text=Merhaba,%20Erbaa%20ba%C4%9F%20yapra%C4%9F%C4%B1%20sipari%C5%9Fi">WhatsApp'tan Sipariş Ver</a>
+        <a class="btn-outline" href="#urunler">Ürünlere Bak ↓</a>
+      </div>
+      <div class="hero-note">Ege yaprağı değil. Erbaa'dan, Erbaa'lı işletmeden.</div>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1504279577054-acfe45a5d3e9?w=1200&q=80" alt="Erbaa bağları">
+      <div class="hero-card"><div><b>Mayıs - Haziran</b><br><span>İlk sürgün, en körpe yaprak</span></div><div style="text-align:right"><b>Tescil No: 258</b><br><span>5 Aralık 2017</span></div></div>
+    </div>
+  </div></div>
+
+  <!-- PROOF -->
+  <div class="proof"><div class="proof-in">
+    <div><b>%100</b><span>Erbaa Narince</span></div>
+    <div><b>1. Sınıf</b><span>El seçimi</span></div>
+    <div><b>81 İl</b><span>Kargo</span></div>
+    <div><b>0</b><span>Katkı maddesi</span></div>
+  </div></div>
+
+  <!-- PRODUCTS -->
+  <section id="urunler">
+    <span class="kicker">ÜRÜNLER</span>
+    <h2>Bir bidon,<br>bir kışlık sarma.</h2>
+    <p class="sub">Fiyatlar net yaprak üzerinden. Bidon brüt ağırlığı değil, içindeki yaprak nettir.</p>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1000&q=80" alt="5 Kg">
+        <div class="card-body"><h3>5 Kg Bidon</h3><p>Aile boyu, ev kullanımı için.</p><div class="price">1.499 ₺ <small>/ bidon</small></div><ul><li>Salamura, 1. sınıf seçim</li><li>Kalem gibi dizili</li><li>Sızdırmaz bidon</li></ul><a class="btn" style="background:#fff;color:#111;border:1px solid #ddd" href="https://wa.me/905000000000?text=Merhaba,%205%20kg%20bidon%20istiyorum">5 Kg Sipariş Ver</a></div>
+      </div>
+      <div class="card featured">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1000&q=80" alt="10 Kg">
+        <div class="card-body"><h3>10 Kg Bidon</h3><p>Kışlık yapanlar, kalabalık aileler için.</p><div class="price">2.799 ₺ <small>/ bidon • Kg başına daha uygun</small></div><ul><li>Salamura, 1. sınıf seçim</li><li>Kalem gibi dizili</li><li>Kargo hasar garantisi</li></ul><a class="btn" href="https://wa.me/905000000000?text=Merhaba,%2010%20kg%20bidon%20istiyorum">10 Kg Sipariş Ver</a></div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1504279577054-acfe45a5d3e9?w=1000&q=80" alt="Toptan">
+        <div class="card-body"><h3>Toptan</h3><p>Restoran, market, ihracat için.</p><div class="price">Teklif Al <small>/ miktara göre</small></div><ul><li>20 Kg üzeri özel fiyat</li><li>Düzenli sevkiyat</li><li>Fatura + irsaliye</li></ul><a class="btn" style="background:#fff;color:#111;border:1px solid #ddd" href="https://wa.me/905000000000?text=Merhaba,%20toptan%20fiyat%20almak%20istiyorum">Teklif Al</a></div>
+      </div>
+    </div>
+
+    <!-- Hesaplayıcı -->
+    <div class="calc">
+      <div>
+        <h3>Kaç bidon lazım?</h3>
+        <p style="color:#666;font-size:14px;margin-top:6px">Seç, toplamı hemen gör. Sipariş WhatsApp'tan tek tıkla gider.</p>
+        <div class="qty" id="qtyBtns">
+          <button class="active" onclick="setQty(1,1499)">1 Bidon • 5 Kg</button>
+          <button onclick="setQty(2,2799)">2 Bidon • 10 Kg</button>
+          <button onclick="setQty(4,5199)">4 Bidon • 20 Kg</button>
+        </div>
+      </div>
+      <div class="calc-total">
+        <span style="font-size:12px;letter-spacing:2px;color:#999;font-weight:800">TOPLAM</span><br>
+        <b id="total">1.499 ₺</b>
+        <p id="totalDesc">1 x 5 Kg Bidon • Kargo WhatsApp'ta netleşir</p>
+        <a class="btn btn-green" style="display:block;text-align:center;margin-top:14px;padding:14px" id="calcBtn" href="https://wa.me/905000000000?text=Merhaba,%205%20kg%20bidon%20istiyorum">Bu Siparişi WhatsApp'tan Gönder</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="surec" style="padding-top:0">
+    <span class="kicker">SÜREÇ</span>
+    <h2>Bağdan sofranıza,<br>4 adımda.</h2>
+    <div class="process">
+      <div class="step"><b>01</b><h3>Sabah hasatı</h3><p>Mayıs ortası - Temmuz ortası, 5-6 dönem. Yaprak güneşte sertleşmeden toplanır.</p></div>
+      <div class="step"><b>02</b><h3>El seçimi</h3><p>Tek tek. Yırtık, kalın, damarlı ayrılır. 2. sınıf karıştırılmaz.</p></div>
+      <div class="step"><b>03</b><h3>Doğal salamura</h3><p>Sadece yaprak + içme suyu + kaya tuzu. Koruyucu yok.</p></div>
+      <div class="step"><b>04</b><h3>Sıkı dizim</h3><p>Kalem gibi dizilir, sızdırmaz paketlenir, 1-3 günde kargoda.</p></div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="hikaye" style="padding-top:0"><div class="split">
+    <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?w=1200&q=80" alt="Bağ">
+    <div>
+      <span class="kicker">HİKAYE</span>
+      <h2>Erbaa Ovası'nda yetişiyor.</h2>
+      <p class="sub">Kelkit Irmağı'nın suladığı ova. Narince burada sadece üzümü için değil, yaprağı için de yetişiyor.</p>
+      <ul class="check">
+        <li>İnce, az tüylü / tüysüz, damarı ince, lobları sığ</li>
+        <li>Kolay sarılır, çabuk pişer, ağızda dağılır</li>
+        <li>2017'den beri coğrafi işaretli, menşe adı tescilli</li>
+      </ul>
+    </div>
+  </div></section>
+
+  <!-- REVIEWS -->
+  <section id="yorumlar" style="padding-top:0"><div class="reviews">
+    <span class="kicker" style="color:#F2D67C">MÜŞTERİLER</span>
+    <h2>Kalem gibi dizilmiş.</h2>
+    <div class="rev-grid">
+      <div class="rev"><p>"Hepsi kalem gibi dizilmiş derler ya, gerçekten de öyle."</p><span>INSTAGRAM YORUMU</span></div>
+      <div class="rev"><p>"Gerçekten yapraklarınız çok güzel, damarsız ve boyutu çok iyi."</p><span>INSTAGRAM YORUMU</span></div>
+      <div class="rev"><p>"Evdekiler çok beğendi, bu sene kışlık yaprağı buradan almaya karar verdiler."</p><span>INSTAGRAM YORUMU</span></div>
+    </div>
+  </div></section>
+
+  <!-- FAQ -->
+  <section id="sss" style="padding-top:0">
+    <span class="kicker">S.S.S</span>
+    <h2>Sipariş vermeden önce.</h2>
+    <div style="margin-top:20px">
+      <div class="faq-item"><button onclick="this.parentElement.classList.toggle('open')">Yaprak tuzlu mu geliyor? <span>+</span></button><p>Evet, salamura tuzludur. Kullanmadan önce ılık suda 15-20 dakika bekletip süzmeniz yeterli.</p></div>
+      <div class="faq-item"><button onclick="this.parentElement.classList.toggle('open')">Bidon su atar mı? <span>+</span></button><p>Yeni basım yaprak su atabilir. Bidonu poşet içinde, serin yerde muhafaza edin.</p></div>
+      <div class="faq-item"><button onclick="this.parentElement.classList.toggle('open')">Kargo ne kadar sürer? <span>+</span></button><p>Türkiye geneline 1-3 iş günü. Bidonlar sızdırmaz paketlenir.</p></div>
+      <div class="faq-item"><button onclick="this.parentElement.classList.toggle('open')">Kapıda ödeme var mı? <span>+</span></button><p>Şu an Havale / EFT ile çalışıyoruz. Detay için WhatsApp'tan yazın.</p></div>
+    </div>
+
+    <div class="final" style="margin-top:50px">
+      <span class="kicker" style="color:#F2D67C">STOK AZALIYOR</span>
+      <h2>Yapraksız kalma.</h2>
+      <p>Mayıs yaprakları bitmeden siparişini oluştur. Bayram öncesi yoğunluk oluyor.</p>
+      <a class="btn" href="https://wa.me/905000000000?text=Merhaba,%20Erbaa%20ba%C4%9F%20yapra%C4%9F%C4%B1%20sipari%C5%9Fi">WhatsApp'tan Yaz</a>
+    </div>
+  </section>
+</div>
+
+<footer>ERBAA BAĞ YAPRAĞIM • Erbaa Narince Bağ Yaprağı • Tokat / Erbaa • Coğrafi İşaret No: 258<br>© 2026</footer>
+
+<div class="sticky-bar"><span>5 Kg Bidon • 1.499 ₺</span><a href="https://wa.me/905000000000?text=Merhaba,%20Erbaa%20ba%C4%9F%20yapra%C4%9F%C4%B1%20sipari%C5%9Fi">Sipariş Ver →</a></div>
+
+<script>
+function setQty(n,price){
+  document.querySelectorAll('#qtyBtns button').forEach(b=>b.classList.remove('active'));
+  event.target.classList.add('active');
+  document.getElementById('total').textContent = price.toLocaleString('tr-TR')+' ₺';
+  let desc = n===1 ? '1 x 5 Kg Bidon' : n===2 ? '1 x 10 Kg Bidon' : '2 x 10 Kg Bidon • Toptan';
+  document.getElementById('totalDesc').textContent = desc+' • Kargo WhatsApp\'ta netleşir';
+  document.getElementById('calcBtn').href = 'https://wa.me/905000000000?text='+encodeURIComponent('Merhaba, '+desc+' siparişi vermek istiyorum. Toplam: '+price.toLocaleString('tr-TR')+' ₺');
+}
+</script>
+</body>
+</html>
